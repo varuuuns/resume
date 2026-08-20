@@ -1,0 +1,2 @@
+Extended a LangGraph-based, node-driven workflow that automates SMS template testing — enabling safe mid-process resumption for templates still in progress (previously only failed runs could resume) — by adding conditional checks that confirm a template is genuinely safe to continue and prevent duplicate test-message sends, across three connected backend services.
+
